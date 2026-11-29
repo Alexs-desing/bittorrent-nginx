@@ -1,0 +1,8 @@
+services:
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    expose:
+      - 80
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
